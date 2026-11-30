@@ -1,3 +1,47 @@
+> Fork reference note: this repository is a fork of [Curry09/AHE-Beta](https://github.com/Curry09/AHE-Beta). OVIA additions are this README header and the About metadata only; the code is unchanged from the fork point. Credit stays with the upstream authors. Licence: MIT (see LICENSE).
+
+# AHE-Beta, on the OVIA shelf
+
+![Ovia Inc — AHE-Beta harness evolution diagram: user-driven evaluation, team-based modification, and requirement-driven selection](assets/harness-evolution-en-light.svg)
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+AHE-Beta is a requirement-centered loop for evolving coding agent harnesses around a fixed base model. A user simulator works with the harness over multiple turns and files evidence-backed requirements as issues. A team of agents (Triage, Architect, PM, and Developers, delivered through OpenAgents) turns those issues into general fixes, and a change merges only when it resolves a verified requirement. On the held-out tasks reported in the upstream results, pass@1 rises from 21.9% to 33.3% with 40.8% fewer tokens.
+
+The fit with our work runs in four directions. For AI agents, the harness is the layer we tune on every deployment, and this is a working method for improving that layer against requirements instead of benchmark scores. For context engineering, the loop treats requirements, session evidence, and review packages as curated context that decides what changes. For BI and data, the evaluation workflow produces scored runs, traces, and usage records that can be read and compared. For virtual production, the pattern of a team of specialised agents turning admitted requirements into reviewed pull requests is the same shape as a production pipeline that builds, checks, and ships work in stages.
+
+## Story
+
+AHE-Beta grows out of the Agentic Harness Engineering line and answers a weakness its authors name in earlier harness evolution methods: a single evolver patching one failure at a time, accepting changes by benchmark score, ends up with narrow patches and benchmark-specific local optima. The Beta design brings ordinary engineering practice into the loop instead. Simulated users raise requirements, with the evidence attached. Triage filters what is invalid or task-specific, the Architect consolidates related issues by root cause into an RFC, the PM mines needs that no single user stated, and Developers implement the fix. Selection is requirement-driven: benchmarks evaluate the result afterwards and never decide what merges.
+
+The fork sits in the collection as the reference point for requirement-driven harness change. Harness adaptation is work that renews with every model generation, and the checkpoint this project offers, a verified requirement with an evidence package, is stricter and more portable than a score delta. We evaluate the offline demo, the U1 experiment path, and the independent Harbor evaluation workflow from this snapshot, and we read its results tables as the upstream team's own reported numbers.
+
+Upstream ships its own Chinese edition of the README: [README.zh-CN.md](README.zh-CN.md). The upstream documentation follows below, unchanged.
+
+## Français
+
+Note de référence du fork : ce dépôt est un fork de [Curry09/AHE-Beta](https://github.com/Curry09/AHE-Beta). Les ajouts OVIA se limitent à cet en-tête de README et aux métadonnées About ; le code est inchangé depuis le point de fork. Le crédit revient aux auteurs en amont. Licence : MIT (voir LICENSE).
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+
+AHE-Beta est une boucle centrée sur les exigences pour faire évoluer les harnais d'agents de code autour d'un modèle de base fixe. Un simulateur d'utilisateurs soulève des exigences sous forme de tickets documentés ; une équipe d'agents (Triage, Architecte, PM et Développeurs) les transforme en correctifs généraux, et un changement ne fusionne que lorsqu'il résout une exigence vérifiée. Sur les tâches retenues rapportées en amont, le pass@1 passe de 21,9 % à 33,3 % avec 40,8 % de jetons en moins.
+
+Récit : AHE-Beta répond à une faiblesse des méthodes antérieures d'évolution de harnais, où un seul évoluteur corrigeait un échec à la fois en acceptant les changements selon le score, ce qui produisait des correctifs étroits et des optimums locaux propres au benchmark. Ici, la sélection se fait par exigence vérifiée, avec un dossier de preuves, et les benchmarks n'évaluent qu'après coup. Le fork sert de référence pour l'adaptation des harnais dans notre collection : nous y évaluons la démo hors ligne, le parcours d'expérience U1 et le flux d'évaluation Harbor indépendant.
+
+## Español
+
+Nota de referencia del fork: este repositorio es un fork de [Curry09/AHE-Beta](https://github.com/Curry09/AHE-Beta). Las adiciones de OVIA se limitan a este encabezado de README y a los metadatos About; el código no cambia desde el punto de fork. El crédito corresponde a los autores originales. Licencia: MIT (ver LICENSE).
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin.
+
+AHE-Beta es un bucle centrado en requisitos para evolucionar arneses de agentes de código alrededor de un modelo base fijo. Un simulador de usuarios plantea requisitos como incidencias con evidencia; un equipo de agentes (Triage, Arquitecto, PM y Desarrolladores) los convierte en correcciones generales, y un cambio solo se fusiona cuando resuelve un requisito verificado. En las tareas reservadas reportadas por el proyecto original, el pass@1 sube de 21,9% a 33,3% con un 40,8% menos de tokens.
+
+Historia: AHE-Beta responde a una debilidad de los métodos anteriores de evolución de arneses, donde un solo evolucionador corregía un fallo a la vez aceptando cambios por puntuación, lo que producía parches estrechos y óptimos locales propios del benchmark. Aquí la selección se hace por requisito verificado, con un paquete de evidencia, y los benchmarks solo evalúan después. El fork sirve como referencia para la adaptación de arneses en nuestra colección: evaluamos la demo sin conexión, la ruta de experimento U1 y el flujo de evaluación Harbor independiente.
+
+---
+
 # Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses
 
 <div align="left">
